@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.library.controllers.DashboardController"
+            stylesheets="@../css/dashboard.css"
+            style="-fx-background-color: #F5F7FA;">
+
+    <!-- LEFT SIDEBAR -->
+    <left>
+        <VBox spacing="20" style="-fx-background-color: #0E6667; -fx-padding: 30 20; -fx-pref-width: 210;">
+            <Label text="iBasa Digital Library"
+                   style="-fx-text-fill: white; -fx-font-size: 16; -fx-font-weight: bold;"/>
+
+            <VBox spacing="15">
+                <Button text="Dashboard" styleClass="side-btn"/>
+                <Button text="Books" styleClass="side-btn"/>
+                <Button text="Reservations" styleClass="side-btn"/>
+                <Button text="Transactions" styleClass="side-btn"/>
+                <Button text="Announcements" styleClass="side-btn"/>
+                <Button text="Reports" styleClass="side-btn"/>
+                <Button text="Settings" styleClass="side-btn"/>
+            </VBox>
+        </VBox>
+    </left>
+
+    <!-- MAIN CONTENT -->
+    <center>
+        <VBox spacing="20" style="-fx-padding: 30;">
+
+            <!-- TOP CARDS -->
+            <HBox spacing="20">
+                <!-- WHITE CARD -->
+                <VBox alignment="CENTER"
+                      styleClass="card-white">
+
+                    <Label text="Total Books" styleClass="card-title"/>
+                    <Label fx:id="lblTotalBooks" text="1,245" styleClass="card-value"/>
+                </VBox>
+
+                <!-- YELLOW CARD -->
+                <VBox alignment="CENTER"
+                      styleClass="card-yellow">
+
+                    <Label text="Borrowed Books" styleClass="card-title"/>
+                    <Label fx:id="lblBorrowedBooks" text="890" styleClass="card-value"/>
+                </VBox>
+
+                <!-- WHITE CARD -->
+                <VBox alignment="CENTER"
+                      styleClass="card-white">
+
+                    <Label text="Pending Reservations" styleClass="card-title"/>
+                    <Label fx:id="lblPendingReservations" text="15" styleClass="card-value"/>
+                </VBox>
+            </HBox>
+
+            <!-- TABLE SECTION -->
+            <VBox spacing="10"
+                  style="-fx-background-color: white; -fx-padding: 20; -fx-background-radius: 10;">
+
+                <Label text="Recent Reservations"
+                       style="-fx-font-size: 18; -fx-font-weight: bold;"/>
+
+                <TableView fx:id="tableReservations">
+                    <columns>
+                        <TableColumn fx:id="colUser" text="User" prefWidth="120"/>
+                        <TableColumn fx:id="colBook" text="Book Title" prefWidth="200"/>
+                        <TableColumn fx:id="colDate" text="Date" prefWidth="120"/>
+                        <TableColumn fx:id="colStatus" text="Status" prefWidth="140"/>
+                        <TableColumn fx:id="colActions" text="Actions" prefWidth="180"/>
+                    </columns>
+                </TableView>
+            </VBox>
+
+        </VBox>
+    </center>
+</BorderPane>

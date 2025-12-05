@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane fx:id="root" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.library.controllers.MainController">
+
+    <!-- LEFT SIDEBAR -->
+    <left>
+        <VBox spacing="12" prefWidth="180" style="-fx-background-color: #1f2a37; -fx-padding: 20;">
+            <Label text="iBasa Library" style="-fx-text-fill: white; -fx-font-size: 16;"/>
+
+            <Button text="Dashboard" fx:id="btnDashboard" styleClass="navBtn"/>
+            <Button text="Books" fx:id="btnBooks" styleClass="navBtn"/>
+            <Button text="Reservations" fx:id="btnReservations" styleClass="navBtn"/>
+            <Button text="Transactions" fx:id="btnTransactions" styleClass="navBtn"/>
+            <Button text="Announcements" fx:id="btnAnnouncements" styleClass="navBtn"/>
+            <Button text="Reports" fx:id="btnReports" styleClass="navBtn"/>
+            <Button text="Settings" fx:id="btnSettings" styleClass="navBtn"/>
+        </VBox>
+    </left>
+
+    <!-- MAIN CONTENT AREA -->
+    <center>
+        <StackPane fx:id="contentArea" />
+    </center>
+
+
+</BorderPane>

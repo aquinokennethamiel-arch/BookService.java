@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.library.controllers.BooksController"
+      spacing="15" style="-fx-padding: 20;">
+
+    <!-- Top bar: Search + Add + Refresh -->
+    <HBox spacing="10">
+        <TextField fx:id="searchField" promptText="Search books..." prefWidth="300"/>
+        <Button fx:id="btnAdd" text="Add Book"/>
+        <Button fx:id="btnRefresh" text="Refresh"/>
+    </HBox>
+
+    <!-- Books Table -->
+    <TableView fx:id="tableBooks" prefHeight="500">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="80"/>
+            <TableColumn fx:id="colTitle" text="Title" prefWidth="200"/>
+            <TableColumn fx:id="colAuthor" text="Author" prefWidth="150"/>
+            <TableColumn fx:id="colCover" text="Cover Path" prefWidth="200"/>
+            <TableColumn fx:id="colActions" text="Actions" prefWidth="250"/>
+        </columns>
+    </TableView>
+
+</VBox>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.library.controllers.LoginController"
+      spacing="15" style="-fx-padding: 30; -fx-alignment: center;">
+
+    <Label text="Login" style="-fx-font-size: 22; -fx-font-weight: bold;"/>
+
+    <TextField fx:id="txtUser" promptText="Username" prefWidth="250"/>
+    <PasswordField fx:id="txtPass" promptText="Password" prefWidth="250"/>
+
+    <HBox spacing="10">
+        <Button fx:id="btnLogin" text="Login" prefWidth="120"/>
+        <Button fx:id="btnRegister" text="Register" prefWidth="120"/>
+    </HBox>
+
+    <Label fx:id="lblMessage" style="-fx-text-fill: red;"/>
+
+</VBox>

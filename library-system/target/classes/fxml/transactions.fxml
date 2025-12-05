@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.library.controllers.TransactionsController"
+            prefWidth="800" prefHeight="600">
+
+    <Label text="Transactions Screen"
+           layoutX="20" layoutY="20" />
+
+</AnchorPane>

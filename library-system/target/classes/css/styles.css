@@ -1,0 +1,5 @@
+.header { -fx-background-color: #d3d3d3; -fx-padding: 10px; }
+.header-label { -fx-font-size: 16px; -fx-font-weight: bold; }
+
+.sidebar { -fx-background-color: #0ea24b; -fx-pref-width: 140px; -fx-padding: 10px; }
+.section-label { -fx-text-fill: #2c9b36; -fx-padding: 8 0 0 8; -fx-font-weight: bold; }
